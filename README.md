@@ -12,3 +12,6 @@ Asset authorship remains in each package manifest. Launcher: nyumi.cat.
 
 
 Windows setup: [Download nyumi.cat Studio 0.7.2 MSI](https://github.com/nyumisrc/assets/releases/download/assets-v1/nyumi.cat-0.7.2.msi). Public packs download individually without signing in. The MSI installs for the current Windows account and preserves saved settings and downloaded packs.
+
+
+Windows setup: [Download nyumi.cat Studio 0.7.3 MSI](https://github.com/nyumisrc/assets/releases/download/assets-v1/nyumi.cat-0.7.3.msi). Public packs download individually without signing in. The MSI installs for the current Windows account and preserves saved settings and downloaded packs.
