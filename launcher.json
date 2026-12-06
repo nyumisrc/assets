@@ -1,8 +1,8 @@
 {
-  "version": "0.7.1",
-  "url": "https://github.com/nyumisrc/assets/releases/download/assets-v1/nyumi.cat-0.7.1.zip",
-  "releaseAssetId": 842672466,
-  "sha256": "e40374ca629fd73793a45bdc345c1051e50ed8cc81f7fee316aeab67994a96d3",
-  "bytes": 73243042,
-  "installedBytes": 192488744
+  "version": "0.7.2",
+  "url": "https://github.com/nyumisrc/assets/releases/download/assets-v1/nyumi.cat-0.7.2.zip",
+  "releaseAssetId": 842751172,
+  "sha256": "f2d0312844ef4104db482d0f17fbdae5e2f4d9946a2fb90800a5ae65bdbd32ae",
+  "bytes": 73243671,
+  "installedBytes": 192470852
 }
