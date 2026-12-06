@@ -9,3 +9,6 @@ Packs contain cosmetic data only. The launcher verifies each download and extrac
 This repository excludes user profiles, credentials, generated preview/compiled caches, backups and original Steam game files. Incomplete packs and visually rejected prototypes are not published as usable models.
 
 Asset authorship remains in each package manifest. Launcher: nyumi.cat.
+
+
+Windows setup: [Download nyumi.cat Studio 0.7.2 MSI](https://github.com/nyumisrc/assets/releases/download/assets-v1/nyumi.cat-0.7.2.msi). Public packs download individually without signing in. The MSI installs for the current Windows account and preserves saved settings and downloaded packs.
